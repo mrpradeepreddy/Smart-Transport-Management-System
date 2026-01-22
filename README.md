@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Project Summary
+## 📌 Project Summary 
 The **Smart Transport Management System (STMS)** is a ServiceNow-based solution designed to **streamline and automate bus transit operations**. It provides an integrated platform to manage passengers, drivers, buses, schedules, and payments efficiently.  
 
 Key capabilities include:  
